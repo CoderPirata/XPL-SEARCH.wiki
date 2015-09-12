@@ -1,5 +1,3 @@
-#XPL SEARCH!
-
 This wiki is being developed gradually.
 
 * [Introduction](https://github.com/CoderPirata/XPL-SEARCH/wiki/Introduction)
