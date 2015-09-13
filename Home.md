@@ -1,5 +1,5 @@
 #XPL SEARCH
-his wiki is being developed gradually.
+This wiki is being developed gradually.
 
 * [Introduction](https://github.com/CoderPirata/XPL-SEARCH/wiki/Introduction)
 * [Dependencies](https://github.com/CoderPirata/XPL-SEARCH/wiki/Dependencies)
