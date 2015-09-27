@@ -62,8 +62,8 @@ Saves a "search log" containing basic information about the vulnerabilities or e
 ***
 
 ## --save-dir  
-Defines which directory, the folder "log" will be created. This command must be used with the command "--save" or "--save-log".
-`php xpl_search.php --search anything --save --save-dir /medi/pendrive/`
+Defines which directory, the folder "log" will be created. This command must be used with the command "--save" or "--save-log".  
+`php xpl_search.php --search anything --save --save-dir /media/pendrive/`
 
 ***
 
