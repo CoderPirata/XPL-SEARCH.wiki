@@ -36,6 +36,13 @@ Below contains the databases and their respective "ID".
 
 ***
 
+## --no-db
+Remove the indicated databases, indicate the id of the database for remove.  
+`php xpl_search.php --no-db 4`  
+`php xpl_search.php --no-db 2,5`  
+
+***
+
 ## --cve-id  
 Command used to display information related to a specific CVE-ID.  
 `php xpl_search.php --cve-id 2015-9696`
@@ -53,17 +60,23 @@ Saves all vulnerabilities or exploits found during the search.
 The saved files can be found in the folder "log", divided by subdirectories corresponding to each database.  
 `php xpl_search.php --search anything --save`
 
+Now you can define which folder, save the exploits/vulnerabilities, adding the full directory after --save!  
+`php xpl_search.php --search anything --save=/opt/`  
+
 ***
 
 ## --save-log  
 Saves a "search log" containing basic information about the vulnerabilities or exploits found during the search.  
 `php xpl_search.php --search anything --save-log`
 
+Now you can define which folder save the logs, adding the full directory after --save-log!  
+`php xpl_search.php --search anything --save-log=/opt/`  
+
 ***
 
 ## --save-dir  
 Defines which directory, the folder "log" will be created. This command must be used with the command "--save" or "--save-log".  
-`php xpl_search.php --search anything --save --save-dir /media/pendrive/`
+`php xpl_search.php --search anything --save --save-dir=/opt/`  
 
 ***
 
