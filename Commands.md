@@ -118,9 +118,9 @@ Command to install the following dependencies.
 
 ## --theme  
 Command to change the color palette of the tool. Currently only 3 options are available
-`Default -    Colors used since version 0.2`
-`greenworld - "Green World" As its name suggests, this theme is focused on green`
-`vsdark -      VSDark`
+`Default -    Colors used since version 0.2` 
+`greenworld - "Green World" As its name suggests, this theme is focused on green`  
+`vsdark -      VSDark`  
 `wab -         White And Black`  
 `php xpl_search.php --theme=greenworld`
 
