@@ -23,7 +23,7 @@ Option used to update the script, direct of the github, the script running on th
 ***
 
 ## --force-update
-Command to force the tool update
+Command to force the tool update  
 `php xpl_search.php --force-update`
 
 ***
@@ -44,7 +44,7 @@ Below contains the databases and their respective "ID".
 ***
 
 ## --filter  
-Command to filter the results.
+Command to filter the results.  
 `php xpl_search.php --filter`
 
 ***
@@ -111,7 +111,7 @@ Command to install the following dependencies.
 * php5-cli
 * php5-curl
 * curl
-* libcurl3
+* libcurl3  
 `php xpl_search.php --install-dependencie`
 
 ***
@@ -121,7 +121,7 @@ Command to change the color palette of the tool. Currently only 3 options are av
 Default -    Colors used since version 0.2
 greenworld - "Green World" As its name suggests, this theme is focused on green.
 vsdark -      VSDark
-wab -         White And Black
+wab -         White And Black  
 `php xpl_search.php --theme=greenworld`
 
 ***
