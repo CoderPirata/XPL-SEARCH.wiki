@@ -22,6 +22,12 @@ Option used to update the script, direct of the github, the script running on th
 
 ***
 
+## --force-update
+Command to force the tool update
+`php xpl_search.php --force-update`
+
+***
+
 ## --set-db  
 Defines which databases will be used, to define more than one database, use the comma.  
 Below contains the databases and their respective "ID".  
@@ -34,6 +40,12 @@ Below contains the databases and their respective "ID".
  7. [Siph0n](http://siph0n.in/)
 
 `php xpl_search.php --search anything --set-db 1,4`
+
+***
+
+## --filter  
+Command to filter the results.
+`php xpl_search.php --filter`
 
 ***
 
@@ -90,6 +102,27 @@ Used to define a proxy.
 ## --proxy-login  
 sed to define login:pass if the indicated proxy requires authentication.  
 `php xpl_search.php --search anything --proxy 127.0.0.1:80 --proxy-login admin:root`
+
+***
+
+## --install-dependency
+Command to install the following dependencies.
+* php5
+* php5-cli
+* php5-curl
+* curl
+* libcurl3
+`php xpl_search.php --install-dependencie`
+
+***
+
+## --theme  
+Command to change the color palette of the tool. Currently only 3 options are available
+Default -    Colors used since version 0.2
+greenworld - "Green World" As its name suggests, this theme is focused on green.
+vsdark -      VSDark
+wab -         White And Black
+`php xpl_search.php --theme=greenworld`
 
 ***
 
