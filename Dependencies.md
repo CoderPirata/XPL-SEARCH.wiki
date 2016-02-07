@@ -9,3 +9,12 @@ The following items are required for the proper functioning of the script:
 `cURL Version      7.40.0 or higher`  
 `allow_url_fopen   On`  
 `Permission:       Writing & Reading`  
+
+Dependencies necessary:
+```
+php5
+php5-cli
+php5-curl
+curl
+libcurl3
+```
